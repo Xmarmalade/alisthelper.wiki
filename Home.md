@@ -60,17 +60,16 @@ alisthelper提供了对 rclone 基本操作支持，允许你将alist提供的 W
 > [!WARNING]
 > 请注意，由于各大网盘服务商的用户政策复杂性，频繁的文件操作可能违反某些服务商的用户政策，请在完全了解您的网盘服务商的用户政策后使用！
 
-请先将rclone放置于AList同一目录下，长按设置中的AList工作目录即可打开对应的目录。
-
-完成使用后，推荐在Web GUI中配置。
-
+先在设置中设置 rclone 的目录，完成设置后，还需要在alist 和 alisthelper 中设置访问 alist webdav 的账户
+<img src="https://github.com/user-attachments/assets/13a08f1b-45ca-47a7-95b0-2c27352c93ec" alt="account" width="500"/>
+![image](https://github.com/user-attachments/assets/b1ed7141-b65e-45d3-9ac3-33b7acbdd785)
 
 #### 配置
 
 > [!NOTE]
-> 演示使用的 AList 添加了路径为`root/189` 和 `root/baidu` 的存储，添加了一个名称密码均为dav的有读写webdav权限的账号。在使用rclone挂载前，请确保您已经打开了alist。
+> 演示使用的 AList 添加了路径为`root/189` 和 `root/baidu` 的存储，添加了一个名称密码均为 dav 的有读写 webdav 权限的账号。在使用rclone挂载前，请确保您已经打开了alist。
 
-<img src="https://github.com/user-attachments/assets/13a08f1b-45ca-47a7-95b0-2c27352c93ec" alt="account" width="500"/>
+
 
 <img src="https://github.com/user-attachments/assets/2fac8ad5-aa6a-4f31-adc7-c77807c9df17" alt="account" width="500"/>
 
@@ -78,7 +77,8 @@ alisthelper提供了对 rclone 基本操作支持，允许你将alist提供的 W
 > 要在 Windows 上运行 `rclone mount`，您需要下载并安装[WinFsp](https://winfsp.dev/rel/)。WinFsp 是一个开源的 Windows 文件系统代理（Windows File System Proxy）。
 
 
-默认参数为`rclone rcd --rc-user admin --rc-pass admin --rc-web-gui-no-open-browser`，意味着默认情况下不启用Web GUI，同时账号密码均为admin。
+
+默认参数为`rclone rcd --rc-user admin --rc-pass admin --rc-web-gui-no-open-browser`，意味着默认情况下不启用Web GUI，同时 rclone 账号密码均为admin。
 
 要打开rclone Web GUI，可以使用`rclone rcd --rc-user admin --rc-pass admin --rc-web-gui`；
 
