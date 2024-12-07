@@ -52,7 +52,7 @@ Alist Helper是一款使用Flutter开发的应用程序，旨在简化alist在�
 
 ### 使用rclone挂载
 
-alisthelper提供了rclone基本操作支持，允许你将alist提供的WebDAV作为网络驱动器使用，控制面板按钮的功能和alist类似
+alisthelper提供了对 rclone 基本操作支持，允许你将alist提供的 WebDAV 作为网络驱动器使用，控制面板按钮的功能和 alist 类似
 
 > [!NOTE]
 > 关于AList的WebDAV服务，请查看[WebDAV | AList文档](https://alist.nn.ci/zh/guide/webdav.html) ；关于Rclone的详细内容，请参考[Rclone网站](https://rclone.org/)的文档。特别是[rclone mount](https://rclone.org/commands/rclone_mount/)
@@ -68,22 +68,31 @@ alisthelper提供了rclone基本操作支持，允许你将alist提供的WebDAV�
 #### 配置
 
 > [!NOTE]
-> 演示使用的AList添加了一个路径为`root/example`的存储，添加了一个名称密码均为dav的有读写webdav权限的账号。
+> 演示使用的 AList 添加了路径为`root/189` 和 `root/baidu` 的存储，添加了一个名称密码均为dav的有读写webdav权限的账号。在使用rclone挂载前，请确保您已经打开了alist。
+
+<img src="https://github.com/user-attachments/assets/13a08f1b-45ca-47a7-95b0-2c27352c93ec" alt="account" width="500"/>
+
+<img src="https://github.com/user-attachments/assets/2fac8ad5-aa6a-4f31-adc7-c77807c9df17" alt="account" width="500"/>
 
 > [!IMPORTANT]
-> 要在 Windows 上运行 rclone mount，您需要下载并安装[WinFsp](https://winfsp.dev/rel/)。WinFsp 是一个开源的 Windows 文件系统代理（Windows File System Proxy）。
+> 要在 Windows 上运行 `rclone mount`，您需要下载并安装[WinFsp](https://winfsp.dev/rel/)。WinFsp 是一个开源的 Windows 文件系统代理（Windows File System Proxy）。
 
-要打开rclone Web GUI，可以使用`rclone rcd --rc-web-gui`；
-alisthelper默认的rclone启动命令也是`rclone rcd --rc-web-gui`，在alisthelper挂载选项卡中点击启动即可打开，如下图所示：
-![rclone-web-gui](https://github.com/Xmarmalade/alisthelper/assets/16839488/91069a32-a8e3-473f-ab9f-de69a5425f20)
-点击Configs，进入配置模块，添加配置，在第一个选项卡中可以选择配置的名称和类型，这里用example作为名称（您可以自行选择）；类型选择WebDAV：
-![image](https://github.com/Xmarmalade/alisthelper/assets/16839488/703ba9fc-02c1-48ad-a27d-383245fdaf00)
-路径可输入`http://localhost:5244/dav`，名称可设置为AList，用户名密码输入先前已经添加的dav账号，如下图所示：
-![image](https://github.com/Xmarmalade/alisthelper/assets/16839488/4a74583b-f31e-4bf3-81fd-339befcfad33)
-此时可以看到添加了存储，如下图所示：
-![image](https://github.com/Xmarmalade/alisthelper/assets/16839488/36a55013-5a04-451b-a1ab-47e303c85f54)
 
-此时rclone配置已经创建完成，先关闭rclone，在设置中的Rclone启动参数列表中输入`rclone mount example:/ W:`，点击保存即可开始挂载。部分网盘需要特别的参数设置才能使用，您可以自行查找他们的挂载方法。
+默认参数为`rclone rcd --rc-user admin --rc-pass admin --rc-web-gui-no-open-browser`，意味着默认情况下不启用Web GUI，同时账号密码均为admin。
+
+要打开rclone Web GUI，可以使用`rclone rcd --rc-user admin --rc-pass admin --rc-web-gui`；
+
+在挂载面板上启动rclone，之后可以添加存储。
+
+![image](https://github.com/user-attachments/assets/51913e4b-f3dd-4afe-b081-757cc4a88b87)
+
+保存后，可点击运行按钮，如果参数设置无误，挂载成功。
+
+![image](https://github.com/user-attachments/assets/e61b8b19-be5f-450f-a6b3-146692cca606)
+
+> [!NOTE]
+> 部分网盘需要特别的参数设置才能使用，您可以自行查找他们的挂载方法。
+
 
 
 
