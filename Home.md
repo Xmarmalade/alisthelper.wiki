@@ -36,11 +36,11 @@ Alist Helper 是一款使用Flutter开发的应用程序，旨在简化alist在�
 
 ### 使用alist
 
-![home](https://github.com/Xmarmalade/alisthelper/assets/16839488/9bb46db0-7756-4a56-a3e9-708968d88cb6)
+![image](https://github.com/user-attachments/assets/2f4ff934-2dc9-4b1d-8533-bc8ca8cbb11c)
 
 在首页点击`启动`按钮，即可启动AList。
 
- - 若出现了类似于 “是否允许访问网络” 的对话框， 请点击允许，否则alist不能正常访问网络。
+ - 若出现了类似于 “是否允许访问网络” 的对话框，请点击允许，否则 alist 不能正常访问网络。
 
  - 若您是第一次使用AList，AList会初始化一个密码，您会在日志中看到类似于下面的输出内容：`INFO[YYYY-MM-DD HH:MM:SS] Successfully created the admin user and the initial password is: 12abCDef `
    - 这代表您的初始账户是admin 密码则是12abCDef（仅作示例使用，密码是随机生成的），请牢牢记住密码，丢失需要重置。
