@@ -2,7 +2,7 @@
 
 Thank you for supporting the development and maintenance of AlistHelper! By sponsoring, you contribute to better software development and faster updates.
 
-You can sponsor via [[Afdian](https://afdian.com/a/hornigold)](https://afdian.com/a/hornigold).  
+You can sponsor via [Afdian](https://afdian.com/a/hornigold)
 
 ## Sponsorship Levels  
 
