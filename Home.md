@@ -36,7 +36,7 @@ Alist Helper 是一款使用Flutter开发的应用程序，旨在简化alist在�
 
 ### 使用alist
 
-![image](https://github.com/user-attachments/assets/2f4ff934-2dc9-4b1d-8533-bc8ca8cbb11c)
+<img width="666" alt="20241222-alisthelper-alisthelper150918" src="https://github.com/user-attachments/assets/c8b71794-1c91-423b-a269-8cecac511344" />
 
 在首页点击`启动`按钮，即可启动AList。
 
