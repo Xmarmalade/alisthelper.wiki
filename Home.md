@@ -94,7 +94,11 @@ alisthelper提供了对 rclone 基本操作支持，允许你将alist提供的 W
 > [!NOTE]
 > 部分网盘需要特别的参数设置才能使用，您可以自行查找他们的挂载方法。
 
+## 常见错误
 
+### 调整缩放后无法打开界面
+
+https://github.com/Xmarmalade/alisthelper/issues/42#issuecomment-2016314326
 
 
 
