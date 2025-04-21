@@ -83,6 +83,8 @@ alisthelper提供了对 rclone 基本操作支持，允许你将alist提供的 W
 
 要打开rclone Web GUI，可以使用`rclone rcd --rc-user admin --rc-pass admin --rc-web-gui`；
 
+如果需要单独设置rclone配置文件的地址，可以在参数列表中追加`--config`和`path\to\config.conf`，例如分两行输入`--config`和`D:\rclone\rclone.conf`
+
 在挂载面板上启动rclone，之后可以添加存储。
 
 ![image](https://github.com/user-attachments/assets/38422a89-72dd-47e5-a3b0-a75b83875104)
